@@ -17,6 +17,12 @@
         <settingConfig type="boolean" />
     </setting>
 
+	<setting propertyKey="@Properties.bgMode" title="@Strings.bgMode_title">
+		<settingConfig type="list">
+			<listEntry value="0">@Strings.bgAuto</listEntry>
+			<listEntry value="1">@Strings.bgPlain</listEntry>
+		</settingConfig>
+	</setting>
 	<setting propertyKey="@Properties.threshold" title="@Strings.threshold">
 		<settingConfig type="numeric" min="0" max="100" />
 	</setting>
@@ -53,10 +59,4 @@
 		</settingConfig>
 	</setting>
     
-	<setting propertyKey="@Properties.bgMode" title="@Strings.bgMode_title">
-		<settingConfig type="list">
-			<listEntry value="0">@Strings.bgAuto</listEntry>
-			<listEntry value="1">@Strings.bgPlain</listEntry>
-		</settingConfig>
-	</setting>
 </settings>
